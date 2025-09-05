@@ -1,23 +1,18 @@
 [
     {
-      "name": "LOL Surprise! Bal",
-      "price": 14,
-      "image": "../../assets/img/ref_item_1_lolbal.jpg"
+      "name": "Olifant knuffel",
+      "price": 16.99,
+      "image": "../../assets/img/olifant.jpg"
     },
     {
-      "name": "Super Mario Odyssey",
-      "price": 48,
-      "image": "../../assets/img/ref_item_2_mariood.jpg"
+      "name": "Rutger en Thomas en Paco 4, Op Safari!",
+      "price": 19.99,
+      "image": "../../assets/img/rutgerthomas.png"
     },
     {
-      "name": "IPhone 14",
-      "price": 865,
-      "image": "../../assets/img/ref_item_3_iphone.jpg"
-    },
-    {
-        "name": "Pokemon kaarten",
-        "price": 4.65,
-        "image": "../../assets/img/ref_item_4_pokemon.jpg"
+        "name": "Schleich luiaard",
+        "price": 5.95,
+        "image": "../../assets/img/luiaard.png"
       }
       ,
     {
@@ -29,6 +24,12 @@
           "name": "Plakhand",
           "price": 1.69,
           "image": "../../assets/img/ref_item_6_plakhand.png"
+        }
+        ,
+      {
+          "name": "Make up set",
+          "price": 44.95,
+          "image": "../../assets/img/makeup.png"
         }
   ]
   

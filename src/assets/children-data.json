@@ -1,17 +1,17 @@
 [
     {
-      "name": "Lynn",
-      "favoriteColor": "#ff0000",
-      "backgroundColor": "#fadede",
-      "profileImage": "https://media.tenor.com/Lmn8CF4LctoAAAAC/super-mario-odyssey-mario.gif",
-      "allowance": 2.00
+      "name": "Loïs",
+      "favoriteColor": "#930ba3",
+      "backgroundColor": "#facfff",
+      "profileImage": "https://i.pinimg.com/originals/f4/74/4b/f4744b0f44511dd36cca40dc50cb4042.gif",
+      "allowance": 10.00
     },
     {
-      "name": "Evi",
-      "favoriteColor": "#0051ff",
-      "backgroundColor": "#e6f5ff",
-      "profileImage": "https://media.tenor.com/3ugfpIYLTdsAAAAC/hi-hello.gif",
-      "allowance": 0.50
+      "name": "Sammy",
+      "favoriteColor": "#930ba3",
+      "backgroundColor": "#facfff",
+      "profileImage": "https://media.tenor.com/nGXlpmHMFokAAAAM/love-hearts.gif",
+      "allowance": 10.00
     }
   ]
   

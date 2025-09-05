@@ -317,6 +317,15 @@
     .allowanceButton:hover {
       background-color: #1683f7; /* Darker blue on hover */
     }
+
+    .profile-image {
+      max-width: 300px;
+      max-height: 300px;
+      width: auto;
+      height: auto;
+      border-radius: 10px;
+      object-fit: contain;
+    }
     
     
   

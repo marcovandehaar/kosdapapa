@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(/C:\\Code\\Personal\\kosdapapa/**)",
+      "Read(/C:\\Code\\Personal\\kosdapapa/**)",
+      "Read(/C:\\Code\\Personal\\kosdapapa\\src\\assets/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
